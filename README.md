@@ -12,16 +12,16 @@
 
 ---
 
-### 👋 Hi, I'm Muhammad Usman
+### Hi, I'm Muhammad Usman
 
-I build **intelligent AI applications** and **high-performance backends** that solve real problems.
+I build AI applications and backend systems. Selected projects are pinned below.
 
-- 🤖 **AI & Autonomous Agents** — Building smart multi-agent workflows, tool-use systems (MCP), and contextual knowledge search (RAG) using OpenAI, Claude, and Gemini.
-- ⚡ **Full-Stack Delivery** — End-to-end execution: FastAPI & Node backends, vector search (Qdrant), and modern web UIs (Next.js / React / TypeScript).
+- **AI agents** — multi-agent workflows, MCP tool use, and retrieval (RAG) with OpenAI, Claude, and Gemini.
+- **Full-stack** — FastAPI and Node backends, vector search (Qdrant), and Next.js / React / TypeScript frontends.
 
 ---
 
-### 🛠️ Tech Stack
+### Tech stack
 
 | Domain | Technologies |
 | :--- | :--- |
@@ -32,7 +32,7 @@ I build **intelligent AI applications** and **high-performance backends** that s
 
 ---
 
-### 📊 Activity & Stats
+### Activity
 
 
 <div align="center">
@@ -43,7 +43,18 @@ I build **intelligent AI applications** and **high-performance backends** that s
 ---
 
 <p align="center">
-  <em>"Building autonomous systems that think, learn, and act."</em> 🚀
+  <em>AI applications, agents, and backend systems.</em>
 </p>
 
 <!-- Muhammad Usman | MuhammadUsmanGM | MUGM-c8f2-4e9b-c12d -->
+
+---
+
+### Selected projects
+
+- [claude-code](https://github.com/MuhammadUsmanGM/claude-code) — Claude Code in the browser
+- [code-stick](https://github.com/MuhammadUsmanGM/code-stick) — coding agent on a USB drive
+- [autonoma](https://github.com/MuhammadUsmanGM/autonoma) — personal AI assistant
+- [CodeLens](https://github.com/MuhammadUsmanGM/CodeLens) — code review tool
+- [McpProbe](https://github.com/MuhammadUsmanGM/McpProbe) — MCP server testing tool
+- [loop-guard](https://github.com/MuhammadUsmanGM/loop-guard) — loop protection for AI agents
