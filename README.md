@@ -52,9 +52,9 @@ I build AI applications and backend systems. Selected projects are pinned below.
 
 ### Selected projects
 
-- [claude-code](https://github.com/MuhammadUsmanGM/claude-code) — Claude Code in the browser
-- [code-stick](https://github.com/MuhammadUsmanGM/code-stick) — coding agent on a USB drive
+- [claude-code-best-practices](https://github.com/MuhammadUsmanGM/claude-code-best-practices) — Claude Code setup guide and configs
+- [code-stick](https://github.com/MuhammadUsmanGM/code-stick) — portable coding agent on a USB drive
 - [autonoma](https://github.com/MuhammadUsmanGM/autonoma) — personal AI assistant
-- [CodeLens](https://github.com/MuhammadUsmanGM/CodeLens) — code review tool
-- [McpProbe](https://github.com/MuhammadUsmanGM/McpProbe) — MCP server testing tool
-- [loop-guard](https://github.com/MuhammadUsmanGM/loop-guard) — loop protection for AI agents
+- [CodeLens](https://github.com/MuhammadUsmanGM/CodeLens) — codebase search and chat (RAG)
+- [McpProbe](https://github.com/MuhammadUsmanGM/McpProbe) — checks and generates MCP servers
+- [loop-guard](https://github.com/MuhammadUsmanGM/loop-guard) — linter for LLM agent loops
