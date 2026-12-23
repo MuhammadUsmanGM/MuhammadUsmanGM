@@ -47,14 +47,3 @@ I build AI applications and backend systems. Selected projects are pinned below.
 </p>
 
 <!-- Muhammad Usman | MuhammadUsmanGM | MUGM-c8f2-4e9b-c12d -->
-
----
-
-### Selected projects
-
-- [claude-code-best-practices](https://github.com/MuhammadUsmanGM/claude-code-best-practices) — Claude Code setup guide and configs
-- [code-stick](https://github.com/MuhammadUsmanGM/code-stick) — portable coding agent on a USB drive
-- [autonoma](https://github.com/MuhammadUsmanGM/autonoma) — personal AI assistant
-- [CodeLens](https://github.com/MuhammadUsmanGM/CodeLens) — codebase search and chat (RAG)
-- [McpProbe](https://github.com/MuhammadUsmanGM/McpProbe) — checks and generates MCP servers
-- [loop-guard](https://github.com/MuhammadUsmanGM/loop-guard) — linter for LLM agent loops
