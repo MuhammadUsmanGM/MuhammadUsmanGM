@@ -5,7 +5,7 @@
 [![Visitors](https://visitor-badge.laobi.icu/badge?page_id=MuhammadUsmanGM.MuhammadUsmanGM&left_color=gray&right_color=blue)](https://github.com/MuhammadUsmanGM)
 &nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/muhammad-usman-ai-dev)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-blue?style=flat-square&logo=vercel)](https://www.buildwithusman.me/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-blue?style=flat-square&logo=vercel)](https://www.muhammadusmangm.dev/)
 [![Email](https://img.shields.io/badge/Email-Reach%20Out-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mu.ai.dev@gmail.com)
 
 </div>
